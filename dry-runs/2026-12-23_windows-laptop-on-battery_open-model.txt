@@ -1,0 +1,45 @@
+[loading HuggingFaceTB/SmolLM2-135M-Instruct]
+
+1. The same settings, bigger numbers
+[loading checkpoints\pretrained\tinygpt_instruct.pt]
+  model              vocab  context  n_embd  heads  blocks    parameters
+  ours                  68       64     128      4       4       817,476
+  SmolLM2-135M      49,152    8,192     576      9      30   134,515,008
+  165 times our parameters. Its tokens are pieces of words (BPE, Part 1 step 2),
+  ours are single characters.
+
+2. The same idea of a template
+  ours:
+    <|user|>What is the capital of France?<|assistant|>
+  SmolLM2:
+    <|im_start|>system
+    You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+    <|im_start|>user
+    What is the capital of France?<|im_end|>
+    <|im_start|>assistant
+  Its markers are <|im_start|> and <|im_end|>. Each is one token: 178 characters, 37 tokens.
+  It also starts with a 'system' message, a standing instruction that comes before the user's.
+
+3. It predicts the next token
+  most likely next tokens right after the template:
+    'The'        83.1%
+    'Paris'       4.1%
+    'As'          1.8%
+    'Bon'         1.5%
+    'I'           1.4%
+  most likely next tokens after it has written 'The capital of France is':
+    ' Paris'     98.7%
+    ' indeed'     0.2%
+    ' typically'  0.2%
+    'Paris'       0.1%
+    ' generally'  0.1%
+
+4. Our loop runs it
+  'What is the capital of France?'
+    -> 'The capital of France is Paris.'
+  'Write one sentence about the sea.'
+    -> "The sea, a vast and mysterious realm, is a place where the boundaries between reality and dreams blur, and the ocean's power to shape our lives"
+
+Nobody taught it these two instructions one by one. It was trained on far more
+text than ours, then fine-tuned on a wide mix of instructions. Step 7 puts the
+two models side by side.

@@ -1,0 +1,97 @@
+machine:    Windows-11-10.0.26300-SP0
+processor:  Intel64 Family 6 Model 170 Stepping 4, GenuineIntel, 22 logical cores, torch uses 4 threads
+software:   python 3.12.13, torch 2.15.0+cpu
+model:      4 blocks, 4 heads, n_embd 128, context 64, 816,705 parameters
+training:   3000 steps, batch 32, learning rate 0.001
+
+step     0 | train loss 4.316 | test loss 4.319 |     3 s
+--- sample ---
+
+wYsqzyxRlM&AqezsCZEEGUXIMcnDkH!kD3nmD'kJTnBw,&Zd3CWcvZv;mIuNbu$Au&SICjc'&c,VioS;fG!,Dnj3yQ-QYbCSu!k;'BsVHtg3ecZ,?cuQedbusbNWfeI;au sk-f?XWcLIixgC!ELGNJGaYRtP:wSgogrVHBWPyoXHqa
+Y lKiFHVK.yjvFoViBQ?RvkI
+--------------
+step   250 | train loss 2.189 | test loss 2.207 |    34 s
+step   500 | train loss 1.912 | test loss 2.007 |    56 s
+--- sample ---
+
+HENRY POUXES:
+Whery opes dras the nese my raikel's;
+Anle with tose, of chelse foir fond.
+
+For I?
+
+His WAR TIRD:
+Four I det she sequew.
+O storng the is matte mup thounis my
+been thounges our wharwner o
+--------------
+step   750 | train loss 1.777 | test loss 1.889 |    80 s
+step  1000 | train loss 1.650 | test loss 1.823 |   103 s
+--- sample ---
+
+By valing be parveds art and Unows: give good me hert.
+
+RCIIO:
+Boy?
+
+CICINIUe:
+Thou me words, and, and sul frine'stles
+As sheepis theners do which in witch young dine forgut.
+
+ASTHWARY ANNE:
+Wemice wo
+--------------
+step  1250 | train loss 1.600 | test loss 1.796 |   128 s
+step  1500 | train loss 1.552 | test loss 1.752 |   151 s
+--- sample ---
+
+And of his pressanger'd by fromb, and for of man:
+Alace it, get her, I but my lief tongerance:
+Kees should no pare untreot leasageten your king,
+Bids dim and his fullous,---Lord, breath;
+Had him royal
+--------------
+step  1750 | train loss 1.512 | test loss 1.676 |   175 s
+step  2000 | train loss 1.486 | test loss 1.671 |   197 s
+--- sample ---
+
+Chan you nevers?
+
+HERMIONE:
+Must he he capast! le honed, letery, Creetes hear it.
+
+POLIXENES:
+O Edward'st one in hollow?
+
+LUCENTIO:
+Heam upon els matcher, vises, one only hath
+profed it to Rnature and
+--------------
+step  2250 | train loss 1.480 | test loss 1.654 |   221 s
+step  2500 | train loss 1.445 | test loss 1.632 |   244 s
+--- sample ---
+
+certenmen, sir, good man were his dance when
+ed no enchour blood. Har.
+
+RIVERS:
+And I will be so: you, sword, like, I bilieve about off.
+
+LEONTE EDWARD:
+Ah, you know my comfort to night anoral,
+For of
+--------------
+step  2750 | train loss 1.421 | test loss 1.632 |   265 s
+step  3000 | train loss 1.420 | test loss 1.626 |   286 s
+--- sample ---
+
+So we were minisouls in this leadh in themirs wind
+You shall not but socredley: and, since to resign
+As reidow and forral, Edward's trest
+As bring from your grass.
+To quarrel enter bondle
+To a comfort
+--------------
+
+training time: 286 s
+saved E:\build-your-own-llm\checkpoints\tinygpt.pt

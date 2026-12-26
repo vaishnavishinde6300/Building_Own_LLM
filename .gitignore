@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+runs/
+checkpoints/tinygpt.pt
+checkpoints/tinygpt_instruct.pt
+
+# trainer notes, kept off GitHub
+trainer/
+
+# not tested on the real model yet
+part2/catchup/step8_complaint_triage.py

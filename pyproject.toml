@@ -1,0 +1,21 @@
+[project]
+name = "build-your-own-llm"
+version = "0.1.0"
+description = "Weekend webinar: build a tiny GPT one part at a time"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "torch>=2.4",
+    "transformers>=5.27.1",
+]
+
+# CPU-only PyTorch on Windows and Linux: smaller download, no GPU needed.
+# macOS gets the normal PyPI build, which is already CPU/MPS only.
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cpu", marker = "sys_platform != 'darwin'" },
+]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

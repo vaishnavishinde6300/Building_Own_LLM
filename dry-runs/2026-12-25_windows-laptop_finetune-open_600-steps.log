@@ -1,0 +1,114 @@
+machine:    Windows-11-10.0.26300-SP0
+processor:  Intel64 Family 6 Model 170 Stepping 4, GenuineIntel, 22 logical cores, torch uses 4 threads
+software:   python 3.12.13, torch 2.15.0+cpu
+model:      HuggingFaceTB/SmolLM2-135M-Instruct, 134,515,008 parameters
+learning:   the last 8 of 30 blocks, 28,320,768 parameters
+data:       2,000 training examples, 25 test examples
+training:   600 steps, batch 4, learning rate 0.0002
+
+Before fine-tuning
+  'In capitals: habiliments Our' -> 'Habituation is a cognitive bias that occurs when we focus on the familiar stimuli and ignore the unfamiliar ones. This can'   (wrong, right answer: 'HABILIMENTS OUR')
+  'Backwards: sorted to' -> 'Backwards:\n\n- Sorted to\n- Sorted to\n- Sorted to\n- Sorted to'   (wrong, right answer: 'ot detros')
+  'First word of: state with' -> "I'm here to help you craft a compelling first sentence. Here are some tips to get you started:\n\n1."   (wrong, right answer: 'state')
+  'Last word of: TRANIO Dally not' -> 'Last word of: TRANIO Dally not'   (wrong, right answer: 'not')
+  'Count the words: other tribute' -> 'Other tribute: other\n\nThe word "other" appears in the following sentences:\n\n- Other tribute to the'   (wrong, right answer: 'two')
+  'What is the capital of France?' -> 'The capital of France is Paris.'
+  'Write one sentence about the sea.' -> "The sea, a vast and mysterious realm, is a place where the boundaries between reality and dreams blur, and the ocean's power to shape our lives"
+
+step   10 | train loss 5.026 |     4 s
+step   20 | train loss 3.276 |     8 s
+step   30 | train loss 3.357 |    13 s
+step   40 | train loss 3.283 |    17 s
+step   50 | train loss 2.439 |    22 s
+step   60 | train loss 2.742 |    26 s
+step   70 | train loss 3.261 |    30 s
+step   80 | train loss 2.417 |    35 s
+step   90 | train loss 2.058 |    39 s
+step  100 | train loss 1.709 |    44 s
+step  110 | train loss 1.634 |    48 s
+step  120 | train loss 2.801 |    53 s
+step  130 | train loss 3.068 |    58 s
+step  140 | train loss 2.110 |    62 s
+step  150 | train loss 1.843 |    67 s
+--- answers ---
+  'In capitals: habiliments Our' -> 'TAKE THIS INTO YOUR OWN'   (wrong, right answer: 'HABILIMENTS OUR')
+  'Backwards: sorted to' -> 'saht'   (wrong, right answer: 'ot detros')
+  'What is the capital of France?' -> 'The capital of France is Paris'
+  'Write one sentence about the sea.' -> 'the salty sea spray wafting lazily across'
+---------------
+step  160 | train loss 2.074 |    74 s
+step  170 | train loss 2.527 |    79 s
+step  180 | train loss 1.636 |    84 s
+step  190 | train loss 1.918 |    88 s
+step  200 | train loss 1.724 |    93 s
+step  210 | train loss 1.840 |    98 s
+step  220 | train loss 2.107 |   103 s
+step  230 | train loss 2.369 |   108 s
+step  240 | train loss 2.589 |   114 s
+step  250 | train loss 2.314 |   118 s
+step  260 | train loss 1.310 |   123 s
+step  270 | train loss 1.835 |   128 s
+step  280 | train loss 1.380 |   133 s
+step  290 | train loss 1.658 |   138 s
+step  300 | train loss 1.830 |   143 s
+--- answers ---
+  'In capitals: habiliments Our' -> 'HABILIMAGES OF'   (wrong, right answer: 'HABILIMENTS OUR')
+  'Backwards: sorted to' -> 'srot'   (wrong, right answer: 'ot detros')
+  'What is the capital of France?' -> 'The capital of France is Paris'
+  'Write one sentence about the sea.' -> 'The sea, a vast and mysterious realm of endless blue, beckons sailors to explore its depths and coastlines'
+---------------
+step  310 | train loss 1.641 |   151 s
+step  320 | train loss 2.011 |   157 s
+step  330 | train loss 1.615 |   162 s
+step  340 | train loss 1.081 |   167 s
+step  350 | train loss 1.633 |   171 s
+step  360 | train loss 1.083 |   176 s
+step  370 | train loss 1.385 |   180 s
+step  380 | train loss 0.891 |   185 s
+step  390 | train loss 1.472 |   190 s
+step  400 | train loss 0.719 |   194 s
+step  410 | train loss 1.395 |   199 s
+step  420 | train loss 1.177 |   203 s
+step  430 | train loss 0.944 |   208 s
+step  440 | train loss 1.063 |   213 s
+step  450 | train loss 1.424 |   217 s
+--- answers ---
+  'In capitals: habiliments Our' -> 'HABILITIES OF OUR'   (wrong, right answer: 'HABILIMENTS OUR')
+  'Backwards: sorted to' -> 'ot'   (wrong, right answer: 'ot detros')
+  'What is the capital of France?' -> 'THE CAPULAND OF FRANCE IS THE CAPULAND OF FRANCE IT IS THE CAPULAND OF FRANCE IT IS THE'
+  'Write one sentence about the sea.' -> 'The sea, a vast and mysterious realm teeming with life'
+---------------
+step  460 | train loss 1.078 |   227 s
+step  470 | train loss 0.964 |   232 s
+step  480 | train loss 1.138 |   237 s
+step  490 | train loss 1.649 |   242 s
+step  500 | train loss 1.131 |   246 s
+step  510 | train loss 0.341 |   251 s
+step  520 | train loss 1.631 |   256 s
+step  530 | train loss 0.548 |   261 s
+step  540 | train loss 0.942 |   265 s
+step  550 | train loss 0.861 |   271 s
+step  560 | train loss 1.428 |   276 s
+step  570 | train loss 1.592 |   280 s
+step  580 | train loss 1.074 |   284 s
+step  590 | train loss 1.222 |   288 s
+step  600 | train loss 0.802 |   292 s
+
+fine-tuning time: 292 s
+
+After fine-tuning
+  'In capitals: habiliments Our' -> 'HABILMENTES OUR'   (wrong, right answer: 'HABILIMENTS OUR')
+  'Backwards: sorted to' -> 'tseuos'   (wrong, right answer: 'ot detros')
+  'First word of: state with' -> 'state'   (right, right answer: 'state')
+  'Last word of: TRANIO Dally not' -> 'not'   (right, right answer: 'not')
+  'Count the words: other tribute' -> 'two'   (right, right answer: 'two')
+  'What is the capital of France?' -> 'The capital of France is Paris.'
+  'Write one sentence about the sea.' -> 'The sea'
+
+The taught instructions, on 25 phrases the training never saw
+  In capitals:        0 of 6   right
+  Backwards:          0 of 6   right
+  First word of:      6 of 7   right
+  Last word of:       3 of 3   right
+  Count the words:    3 of 3   right
+  all                12 of 25  right

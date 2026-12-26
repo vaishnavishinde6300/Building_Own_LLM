@@ -1,0 +1,60 @@
+[loading checkpoints\pretrained\tinygpt_instruct.pt]
+[loading HuggingFaceTB/SmolLM2-135M-Instruct]
+
+1. The five instructions we taught ours, on phrases it never saw
+
+  instruction:  'In capitals: habiliments Our'
+  right answer: 'HABILIMENTS OUR'
+  ours:         'HABILIMENTS OUR'
+  SmolLM2:      'Habituation is a cognitive bias that occurs when we focus on the familiar stimuli and ignore the unfamiliar ones. This can lead to a decrease in the'
+
+  instruction:  'Backwards: sorted to'
+  right answer: 'ot detros'
+  ours:         'ot detros'
+  SmolLM2:      'Backwards:\n\n- Sorted to\n- Sorted to\n- Sorted to\n- Sorted to\n- Sorted to\n'
+
+  instruction:  'First word of: state with'
+  right answer: 'state'
+  ours:         'state'
+  SmolLM2:      "I'm here to help you craft a compelling first sentence. Here are some tips to get you started:\n\n1. **Be concise**: Your first"
+
+  instruction:  'Last word of: TRANIO Dally not'
+  right answer: 'not'
+  ours:         'not'
+  SmolLM2:      'Last word of: TRANIO Dally not'
+
+  instruction:  'Count the words: other tribute'
+  right answer: 'two'
+  ours:         'two'
+  SmolLM2:      'Other tribute: other\n\nThe word "other" appears in the following sentences:\n\n- Other tribute to the great and powerful King Arthur.'
+
+2. Instructions we never taught ours
+
+  instruction:  'What is the capital of France?'
+  ours:         'fazital OF FRAN'
+  SmolLM2:      'The capital of France is Paris.'
+
+  instruction:  'Write one sentence about the sea.'
+  ours:         'four'
+  SmolLM2:      "The sea, a vast and mysterious realm, is a place where the boundaries between reality and dreams blur, and the ocean's power to shape our lives"
+
+  instruction:  'Is fire hot or cold?'
+  ours:         'ROK COLDW'
+  SmolLM2:      'Fire is a complex phenomenon that can be classified as a medium-temperature heat source. It is a combination of heat, pressure, and temperature that can'
+
+  instruction:  'Make it loud: my good lord'
+  ours:         'lord'
+  SmolLM2:      '"My good lord, I\'m glad you\'re here. I\'m glad you\'re here. I\'m glad you\'re here. I\'m glad you'
+
+3. What is different between them
+
+                    ours                                  SmolLM2-135M-Instruct
+  parameters        817,476                               134,515,008
+  first trained on  1,115,394 characters of Shakespeare   2 trillion tokens of text and code (from its model card)
+  then fine-tuned   20,000 examples of 5 instructions     conversations covering many kinds of instruction
+  how it runs       predict the next token, repeat        predict the next token, repeat
+
+Ours does what its examples showed and nothing else. The open model was shown
+far more, so it attempts anything, and it still gets simple things wrong. The
+large models you use every day are the same kind of machine with more parameters,
+more text and more examples.

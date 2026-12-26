@@ -1,0 +1,35 @@
+  merge  1: 'e' + ' ' -> 'e '   (seen 2,734 times)
+  merge  2: 't' + 'h' -> 'th'   (seen 2,054 times)
+  merge  3: 't' + ' ' -> 't '   (seen 1,441 times)
+  merge  4: 's' + ' ' -> 's '   (seen 1,383 times)
+  merge  5: 'o' + 'u' -> 'ou'   (seen 1,327 times)
+  merge  6: ',' + ' ' -> ', '   (seen 1,160 times)
+  merge  7: 'd' + ' ' -> 'd '   (seen 1,133 times)
+  merge  8: 'e' + 'r' -> 'er'   (seen 997 times)
+  merge  9: 'a' + 'n' -> 'an'   (seen 858 times)
+  merge 10: 'i' + 'n' -> 'in'   (seen 834 times)
+bpe train s 2.592895030975342
+missing chars set()
+encode s 18.942861557006836 620854 1.7965479806846698
+868105
+0 5.7 5.715 val per char approx 3.181 11
+500 3.175 3.338 val per char approx 1.858 166
+1000 2.692 3.01 val per char approx 1.675 211
+1500 2.575 2.862 val per char approx 1.593 255
+2000 2.43 2.802 val per char approx 1.56 296
+2500 2.362 2.778 val per char approx 1.547 337
+3000 2.283 2.811 val per char approx 1.565 378
+
+Is the warm'd of priested.
+
+COMINIUS:
+I vault knows unprove me;
+For there I cannot speak of dust up my force.
+
+First Cast in thiercing:
+This is not in the rail and helping our noblesse?
+If you have therelied both to deny them born.
+Out, noble aching wrare's of the side?
+
+BUCKINGHAM:
+And then

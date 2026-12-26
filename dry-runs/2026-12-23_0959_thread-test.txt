@@ -1,0 +1,11 @@
+machine:   Windows-11-10.0.26300-SP0
+processor: Intel64 Family 6 Model 170 Stepping 4, GenuineIntel, 22 logical cores
+software:  python 3.12.13, torch 2.15.0+cpu
+default threads: 16
+
+ 1 threads:    291 ms per step  ->   14.5 minutes for 3000 steps
+ 2 threads:    148 ms per step  ->    7.4 minutes for 3000 steps
+ 4 threads:     82 ms per step  ->    4.1 minutes for 3000 steps
+ 6 threads:    118 ms per step  ->    5.9 minutes for 3000 steps
+ 8 threads:    107 ms per step  ->    5.4 minutes for 3000 steps
+16 threads:    122 ms per step  ->    6.1 minutes for 3000 steps

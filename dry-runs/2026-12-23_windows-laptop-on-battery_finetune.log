@@ -1,0 +1,72 @@
+machine:    Windows-11-10.0.26300-SP0
+processor:  Intel64 Family 6 Model 170 Stepping 4, GenuineIntel, 22 logical cores, torch uses 4 threads
+software:   python 3.12.13, torch 2.15.0+cpu
+model:      the Part 1 model + 3 special tokens, 817,476 parameters
+data:       20,000 training examples, 500 test examples
+training:   3000 steps, batch 32, learning rate 0.001
+
+step     0 | train loss 4.867 | test loss 5.014 |     4 s
+--- answers ---
+'In capitals: thus the bowl should' -> 'I\n\nPARIS:\nThe lord, and there'   (right answer: 'THUS THE BOWL SHOULD')
+'Backwards: It likes' -> 'All the state of the strong of the state\nTh'   (right answer: 'sekil tI')
+'First word of: PROSPERO Go make' -> 'O:\nAnd there is the state of th'   (right answer: 'PROSPERO')
+'Last word of: you husband be not' -> 'ble the serves of the state\nTh'   (right answer: 'not')
+'Count the words: strike me you' -> 'till thee thee the state\nThat th'   (right answer: 'three')
+---------------
+step   250 | train loss 1.423 | test loss 1.787 |    70 s
+step   500 | train loss 0.702 | test loss 0.953 |    99 s
+--- answers ---
+'In capitals: thus the bowl should' -> 'THOU THOU THOUGH THO'   (right answer: 'THUS THE BOWL SHOULD')
+'Backwards: It likes' -> 'sles I'   (right answer: 'sekil tI')
+'First word of: PROSPERO Go make' -> 'ProCROMPEROPER'   (right answer: 'PROSPERO')
+'Last word of: you husband be not' -> 'not'   (right answer: 'not')
+'Count the words: strike me you' -> 'three'   (right answer: 'three')
+---------------
+step   750 | train loss 0.254 | test loss 0.389 |   149 s
+step  1000 | train loss 0.107 | test loss 0.229 |   233 s
+--- answers ---
+'In capitals: thus the bowl should' -> 'THUS THE BOHT SHOULD'   (right answer: 'THUS THE BOWL SHOULD')
+'Backwards: It likes' -> 'sekil tI'   (right answer: 'sekil tI')
+'First word of: PROSPERO Go make' -> 'PROSPERO'   (right answer: 'PROSPERO')
+'Last word of: you husband be not' -> 'not'   (right answer: 'not')
+'Count the words: strike me you' -> 'three'   (right answer: 'three')
+---------------
+step  1250 | train loss 0.072 | test loss 0.159 |   322 s
+step  1500 | train loss 0.054 | test loss 0.124 |   410 s
+--- answers ---
+'In capitals: thus the bowl should' -> 'THUS THE BOULD SHOUL'   (right answer: 'THUS THE BOWL SHOULD')
+'Backwards: It likes' -> 'sekil tI'   (right answer: 'sekil tI')
+'First word of: PROSPERO Go make' -> 'PROSPERO GO'   (right answer: 'PROSPERO')
+'Last word of: you husband be not' -> 'not'   (right answer: 'not')
+'Count the words: strike me you' -> 'three'   (right answer: 'three')
+---------------
+step  1750 | train loss 0.066 | test loss 0.126 |   519 s
+step  2000 | train loss 0.037 | test loss 0.078 |   605 s
+--- answers ---
+'In capitals: thus the bowl should' -> 'THUS THE BOWLUO BO'   (right answer: 'THUS THE BOWL SHOULD')
+'Backwards: It likes' -> 'sekil tI'   (right answer: 'sekil tI')
+'First word of: PROSPERO Go make' -> 'PROSPEROS'   (right answer: 'PROSPERO')
+'Last word of: you husband be not' -> 'not'   (right answer: 'not')
+'Count the words: strike me you' -> 'three'   (right answer: 'three')
+---------------
+step  2250 | train loss 0.046 | test loss 0.096 |   748 s
+step  2500 | train loss 0.032 | test loss 0.087 |   833 s
+--- answers ---
+'In capitals: thus the bowl should' -> 'THUS THOBL SHOULD'   (right answer: 'THUS THE BOWL SHOULD')
+'Backwards: It likes' -> 'sekil tI'   (right answer: 'sekil tI')
+'First word of: PROSPERO Go make' -> 'PROSEROSERO'   (right answer: 'PROSPERO')
+'Last word of: you husband be not' -> 'not'   (right answer: 'not')
+'Count the words: strike me you' -> 'three'   (right answer: 'three')
+---------------
+step  2750 | train loss 0.031 | test loss 0.067 |   917 s
+step  3000 | train loss 0.028 | test loss 0.048 |  1003 s
+--- answers ---
+'In capitals: thus the bowl should' -> 'THUS THE BOWL SHOULD'   (right answer: 'THUS THE BOWL SHOULD')
+'Backwards: It likes' -> 'sekil ti'   (right answer: 'sekil tI')
+'First word of: PROSPERO Go make' -> 'PROSPERO'   (right answer: 'PROSPERO')
+'Last word of: you husband be not' -> 'not'   (right answer: 'not')
+'Count the words: strike me you' -> 'three'   (right answer: 'three')
+---------------
+
+fine-tuning time: 1003 s
+saved E:\build-your-own-llm\checkpoints\pretrained\tinygpt_instruct.pt

@@ -1,0 +1,28 @@
+[loading checkpoints\pretrained\tinygpt_instruct.pt]
+
+1. The taught instructions, on 500 phrases the training never saw
+  In capitals:          96 of 105  right   (91%)
+  Backwards:            68 of 97   right   (70%)
+  First word of:       100 of 104  right   (96%)
+  Last word of:         97 of 102  right   (95%)
+  Count the words:      90 of 92   right   (98%)
+  all                  451 of 500  right   (90%)
+
+   Some of its answers:
+   'First word of: PROSPERO Go make' -> 'PROSPERO'   (right)
+   'In capitals: thus the bowl should' -> 'THUS THE BOWL SHOULD'   (right)
+   'Backwards: It likes' -> 'sekil ti'   (wrong, should be 'sekil tI')
+   'Count the words: strike me you' -> 'three'   (right)
+   'Last word of: you husband be not' -> 'not'   (right)
+
+2. Instructions it was never taught
+  'Make it loud: my good lord' -> 'lord'   (the same task in other words)
+  'Say it in reverse: my good lord' -> 'lord'   (the same task in other words)
+  'Second word of: my good lord' -> 'of'   (a new task)
+  'Say it twice: my lord' -> 'my lord'   (a new task)
+  'Count the words: to be or not to be that is' -> 'fo'   (more words than it ever saw)
+  'What is your name?' -> 'nAMENAMER'   (a question)
+
+It learned the instructions in the training examples and nothing else.
+Following an instruction it has never seen needs far more examples,
+of far more kinds, and a far bigger model. Step 6 looks at one.
